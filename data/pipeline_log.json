@@ -359,5 +359,12 @@
     "status": "ok",
     "summary": "Confirme la publicacion semanal (20 notas nuevas, commit 558a7539, 274 notas vigentes) verificando de forma independiente build-site.yml (run 44780628340, success) y attach-photos.yml (run 44780658431, success); revise home, las 8 categorias y el permalink propio de cada una de las 20 notas nuevas -- ninguna muestra 'photo fallback', todas con foto real de Pexels. No fue necesario reparar nada.",
     "link": "https://github.com/carlospt-74/good-news/actions/runs/44780628340"
+  },
+  {
+    "timestamp_utc": "2026-11-27T12:09:09Z",
+    "trigger": "fase_a",
+    "status": "ok",
+    "summary": "Borrador semanal generado: 19 notas, 8 categorias, 12 paises, 3 catolicas. Correo enviado.",
+    "link": "https://github.com/carlospt-74/good-news/commit/74e9209fdb0d5f70bf3c9b9a7f37b9e876f98917"
   }
 ]
