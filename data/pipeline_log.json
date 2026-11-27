@@ -366,5 +366,11 @@
     "status": "ok",
     "summary": "Borrador semanal generado: 19 notas, 8 categorias, 12 paises, 3 catolicas. Correo enviado.",
     "link": "https://github.com/carlospt-74/good-news/commit/74e9209fdb0d5f70bf3c9b9a7f37b9e876f98917"
+  },
+  {
+    "timestamp_utc": "2026-11-27T12:46:02Z",
+    "trigger": "vigia_fase_a",
+    "status": "ok",
+    "summary": "Fase A generó borrador y correo sin problema (archivo pendiente_2026-11-27.json en el repo y correo 'Buenas Noticias — borrador semanal del 2026-11-27' enviado); no fue necesario intervenir."
   }
 ]
