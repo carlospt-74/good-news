@@ -385,5 +385,12 @@
     "status": "ok",
     "summary": "Confirme la publicacion semanal (18 notas nuevas, commit 085e2a41, 289 notas vigentes) verificando de forma independiente build-site.yml (run 46039453552, success) y attach-photos.yml (run 46039476424, success); revise home, las 8 categorias y el permalink propio de cada una de las 18 notas nuevas (confirmando la lista real via diff de arboles git, no solo el conteo del correo) -- ninguna muestra 'photo fallback', todas con foto real de Pexels. No fue necesario reparar nada.",
     "link": "https://github.com/carlospt-74/good-news/actions/runs/46039453552"
+  },
+  {
+    "timestamp_utc": "2026-12-04T12:28:00Z",
+    "trigger": "fase_a",
+    "status": "ok",
+    "summary": "Borrador semanal generado: 26 notas, 8 categorias (Deportes, Economia, Ciencia y Salud, Medio Ambiente, Sociedad, Tecnologia, Cultura, IA), 14 paises/territorios (Costa Rica, Puerto Rico, Jamaica, EE.UU., Colombia, Peru, Chile, Argentina, Brasil, Bolivia, Canada, Montserrat, Mexico, Panama), 4 catolicas/Vaticano. Busqueda ampliada a todo el continente americano con busqueda dedicada catolica/Vaticano. Correo de revision enviado a Charly.",
+    "link": "https://github.com/carlospt-74/good-news/commit/fa36a4d792180b7d6cf1c1013dcb9c6e4a9ced13"
   }
 ]
