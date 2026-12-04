@@ -398,5 +398,11 @@
     "trigger": "vigia_fase_a",
     "status": "ok",
     "summary": "Fase A generó borrador y correo sin problema (archivo pendiente_2026-12-04.json de 33128 bytes en el repo y correo 'Buenas Noticias — borrador semanal del 2026-12-04, listo para tu revisión' enviado); no fue necesario intervenir."
+  },
+  {
+    "timestamp_utc": "2026-12-04T17:08:31Z",
+    "trigger": "build-site-action",
+    "status": "ok",
+    "summary": "Reconstruccion automatica via GitHub Action: 26 notas nuevas agregadas. Total vigente: 312 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)"
   }
 ]
