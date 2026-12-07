@@ -55,6 +55,10 @@ Cambios permanentes a partir de hoy (ver `PROJECT_CONTEXT.md` y las skills `buen
 
 Esta entrada corrige, de pasada, la ambigüedad de la regla de región heredada de entradas anteriores: nunca fue "no Europa/Asia/Oceanía como tema", sino "no medios de esas regiones como fuente".
 
+## 2026-12-07 — Analítica con Umami Cloud
+
+`page_shell()` en `scripts/build_site.py` agrega el script de Umami Cloud (`https://cloud.umami.is/script.js`, con `data-website-id` del sitio y `data-domains="buenasnoticias.charlymx.com"` para que solo cuente visitas del dominio real) justo antes de `</body>` en todas las páginas generadas. Como las notas ya publicadas quedan congeladas, el cambio se aplicó a todo el sitio con `build-site.yml` y `rebuild_notes` = true.
+
 ## 2026-10-04 — Mudanza a buenasnoticias.charlymx.com
 
 El sitio pasó de https://carlospt-74.github.io/good-news/ a https://buenasnoticias.charlymx.com/ (CNAME en Cloudflare apuntando a `carlospt-74.github.io`, dominio personalizado y HTTPS activados en Settings → Pages; archivo `CNAME` en la raíz del repo). Cambios de código: `ROOT` en `assets/partials.js` y en `scripts/build_site.py` pasó de `/good-news/` a `/`, y el enlace público de compartir en WhatsApp usa el dominio nuevo. Se regeneraron todas las notas con `rebuild_notes` = true. GitHub redirige las URLs viejas de `github.io/good-news/` al dominio nuevo. También se sacó `scripts/__pycache__/` del repo y se agregó `.gitignore`.
