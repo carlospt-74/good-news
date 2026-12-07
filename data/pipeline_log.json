@@ -410,5 +410,11 @@
     "trigger": "vigia_fase_b",
     "status": "ok",
     "summary": "Confirme la publicacion semanal (26 notas nuevas, commit b0b487bb, 312 notas vigentes) verificando de forma independiente build-site.yml (run 47383712483, success) y attach-photos.yml (run 47383751306, success). Revise home + 8 categorias + las 26 paginas propias de las notas nuevas: ninguna muestra photo fallback, no fue necesaria reparacion."
+  },
+  {
+    "timestamp_utc": "2026-12-07T21:11:11Z",
+    "trigger": "build-site-action",
+    "status": "ok",
+    "summary": "Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 309 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)"
   }
 ]
