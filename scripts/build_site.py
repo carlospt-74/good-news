@@ -722,6 +722,7 @@ def page_shell(*, title, base_prefix, body_html, active_category=None, descripti
   <noscript><div class="wrap"><div class="note"><p><strong>Buenas Noticias no aloja el contenido completo de las notas; siempre enlazamos a la fuente original.</strong></p></div></div></noscript>
 </footer>
 <script defer src="{base_prefix}assets/partials.js"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="29ddcfa1-7125-4eda-b735-a24885ba51f5" data-domains="buenasnoticias.charlymx.com"></script>
 </body>
 </html>"""
 
