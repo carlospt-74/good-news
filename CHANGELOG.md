@@ -55,6 +55,10 @@ Cambios permanentes a partir de hoy (ver `PROJECT_CONTEXT.md` y las skills `buen
 
 Esta entrada corrige, de pasada, la ambigüedad de la regla de región heredada de entradas anteriores: nunca fue "no Europa/Asia/Oceanía como tema", sino "no medios de esas regiones como fuente".
 
+## 2026-12-07 — Excluir visitas propias de Umami con ?no_medir=1
+
+`assets/partials.js` (plantilla en `scripts/build_site.py`) lee el parámetro `no_medir` de la URL: `?no_medir=1` guarda `localStorage["umami.disabled"] = "1"` en ese navegador (bandera oficial de Umami para no contar visitas) y `?no_medir=0` la quita. Va en el JS compartido, que se carga antes del script de Umami, así que aplica a todas las páginas sin regenerar las notas. La bandera es por navegador y por dominio (`buenasnoticias.charlymx.com`).
+
 ## 2026-12-07 — Analítica con Umami Cloud
 
 `page_shell()` en `scripts/build_site.py` agrega el script de Umami Cloud (`https://cloud.umami.is/script.js`, con `data-website-id` del sitio y `data-domains="buenasnoticias.charlymx.com"` para que solo cuente visitas del dominio real) justo antes de `</body>` en todas las páginas generadas. Como las notas ya publicadas quedan congeladas, el cambio se aplicó a todo el sitio con `build-site.yml` y `rebuild_notes` = true.

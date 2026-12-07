@@ -534,6 +534,14 @@ def category_nav_items():
 
 _PARTIALS_JS_TEMPLATE = """(function () {
   var ROOT = "/";
+
+  // Excluir mis propias visitas de Umami: abrir cualquier pagina con ?no_medir=1
+  // guarda la bandera de Umami en este navegador; ?no_medir=0 la quita.
+  try {
+    var NO_MEDIR = new URLSearchParams(window.location.search).get("no_medir");
+    if (NO_MEDIR === "1") localStorage.setItem("umami.disabled", "1");
+    else if (NO_MEDIR === "0") localStorage.removeItem("umami.disabled");
+  } catch (e) {}
   var CATEGORIES = __CATEGORIES_JSON__;
   var ICONS = ROOT + "assets/icons.svg#";
   var YEAR = new Date().getFullYear();
