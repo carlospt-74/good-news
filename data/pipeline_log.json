@@ -422,5 +422,12 @@
     "trigger": "build-site-action",
     "status": "ok",
     "summary": "Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 309 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)"
+  },
+  {
+    "timestamp_utc": "2026-12-11T12:24:09Z",
+    "trigger": "fase_a",
+    "status": "ok",
+    "summary": "Borrador semanal generado: 24 notas, 8 categorias, 10 paises/territorios distintos mas Vatican News, 3 catolicas/Vaticano. Correo de revision enviado a carlos.perezt@gmail.com.",
+    "link": "https://github.com/carlospt-74/good-news/commit/4f2e6eebf443cff33019b99314f63fab837f2dbe"
   }
 ]
