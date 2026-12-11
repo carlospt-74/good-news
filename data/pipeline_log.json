@@ -429,5 +429,11 @@
     "status": "ok",
     "summary": "Borrador semanal generado: 24 notas, 8 categorias, 10 paises/territorios distintos mas Vatican News, 3 catolicas/Vaticano. Correo de revision enviado a carlos.perezt@gmail.com.",
     "link": "https://github.com/carlospt-74/good-news/commit/4f2e6eebf443cff33019b99314f63fab837f2dbe"
+  },
+  {
+    "timestamp_utc": "2026-12-11T12:46:04Z",
+    "trigger": "vigia_fase_a",
+    "status": "ok",
+    "summary": "Fase A generó borrador (pendiente_2026-12-11.json, 33066 bytes en data/pending) y correo \"Buenas Noticias — borrador semanal del 2026-12-11, listo para tu revision\" sin problema; no fue necesario intervenir."
   }
 ]
