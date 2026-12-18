@@ -47,8 +47,15 @@
 </header>
 <main>
   <h1>Buenas Noticias -- estado del pipeline</h1>
-  <p class="sub">Historial de las corridas de Fase A, Fase B y sus dos vigías. Página de uso interno (no aparece en el menú del sitio ni se indexa en buscadores). Todas las horas se muestran en hora de Monterrey, México (UTC-6). Generada automáticamente en cada corrida -- última actualización: 18-dic-26 - 6:32:29 a.m.</p>
+  <p class="sub">Historial de las corridas de Fase A, Fase B y sus dos vigías. Página de uso interno (no aparece en el menú del sitio ni se indexa en buscadores). Todas las horas se muestran en hora de Monterrey, México (UTC-6). Generada automáticamente en cada corrida -- última actualización: 18-dic-26 - 6:47:24 a.m.</p>
   
+  <div class="run">
+    <div class="ts">18-dic-26 - 6:47:24 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Fase A genero borrador y correo sin problema (pendiente_2026-12-18.json presente en el repo); no fue necesario intervenir.</div>
+  </div>
+
   <div class="run">
     <div class="ts">18-dic-26 - 6:32:29 a.m.</div>
     <div class="trig">Fase A — búsqueda + borrador</div>
@@ -460,13 +467,6 @@
     <div class="trig">Fase B — aprobación + publicación</div>
     <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
     <div class="summary">Publicó 10 notas nuevas (aprobación explícita por correo: &#x27;Adelante con la publicación&#x27;). Por un límite técnico de la sesión, esta semana solo se subieron los datos y las páginas de las notas nuevas — home y páginas de categoría no se regeneraron en el sitio en vivo (quedan con el estado anterior); no afecta la información de las notas, que ya son accesibles en su URL directa. <a href="https://github.com/carlospt-74/good-news/commit/9fa3b166418ec06b0d1ec7b711c9f473f26b67cc" target="_blank" rel="noopener">(ver detalle)</a></div>
-  </div>
-
-  <div class="run">
-    <div class="ts">25-sep-26 - 12:32:05 p.m.</div>
-    <div class="trig">Vigía Fase B</div>
-    <div><span class="status-pill" style="color:#8a6d1d; background:#faf1d9">Aviso</span></div>
-    <div class="summary">La publicacion semanal empezo normal (commits [1/16]..[6c/16], 17:13-18:17 UTC) pero el plan de 16 pasos nunca llego a 16/16; a las 18:25 UTC arranco una secuencia nueva y mucho mas larga (&quot;fix 1/81&quot; en adelante, sin precedente en semanas anteriores). No hay correo de confirmacion ni de fallo de Fase B, y pendiente_2026-09-25.json sigue sin borrarse. Avise a Charly por correo con los detalles y enlaces; no intente reparar ni detener el proceso. <a href="https://github.com/carlospt-74/good-news/commits/main" target="_blank" rel="noopener">(ver detalle)</a></div>
   </div>
 </main>
 <footer>Buenas Noticias -- panel interno de monitoreo del pipeline editorial.</footer>
