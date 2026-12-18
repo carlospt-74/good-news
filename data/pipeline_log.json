@@ -448,5 +448,12 @@
     "status": "ok",
     "summary": "Confirme la publicacion semanal (24 notas nuevas, commit 0b559864, 320 notas vigentes en 10 categorias) verificando de forma independiente build-site.yml (run 48832776204, success) y attach-photos.yml (run 48832813227, success). Revise home + 8 categorias + las 24 paginas propias de las notas nuevas: ninguna muestra photo fallback, no fue necesaria reparacion.",
     "link": "https://github.com/carlospt-74/good-news/actions/runs/48832776204"
+  },
+  {
+    "timestamp_utc": "2026-12-18T12:32:29Z",
+    "trigger": "fase_a",
+    "status": "ok",
+    "summary": "Borrador semanal generado: 23 notas, 9 categorias, paises de todo el continente (3 catolicas/Vaticano: Vatican News, Univision, Caritas Colombia). Correo de revision enviado.",
+    "link": "https://github.com/carlospt-74/good-news/commit/1bfb6af6e7bc4b05f187b8f72fdb96423e05fd8f"
   }
 ]
