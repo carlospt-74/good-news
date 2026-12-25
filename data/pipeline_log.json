@@ -493,5 +493,12 @@
     "trigger": "build-site-action",
     "status": "ok",
     "summary": "Reconstruccion automatica via GitHub Action: 22 notas nuevas agregadas. Total vigente: 321 notas en 11 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)"
+  },
+  {
+    "timestamp_utc": "2026-12-25T18:17:00Z",
+    "trigger": "vigia_fase_b",
+    "status": "ok",
+    "summary": "Confirme la publicacion semanal (22 notas nuevas, commit 92bf9b02, 321 notas vigentes en 11 categorias; 2 notas del lote original se omitieron por duplicado de URL, sin intervencion necesaria) verificando de forma independiente build-site.yml (run 51819613413, success) y attach-photos.yml (run 51819643366, success). Revise home + 6 categorias afectadas + las 22 paginas propias de las notas nuevas: ninguna muestra el marcador photo fallback, no fue necesaria reparacion.",
+    "link": "https://github.com/carlospt-74/good-news/actions/runs/51819613413"
   }
 ]
