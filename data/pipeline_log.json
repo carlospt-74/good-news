@@ -474,5 +474,12 @@
     "status": "ok",
     "summary": "Confirme la publicacion semanal (23 notas nuevas, commit 6eed78c8, 310 notas vigentes en 11 categorias) verificando de forma independiente build-site.yml (run 50345800887, success) y attach-photos.yml (run 50345851132, success). Revise home + 9 categorias + las 23 paginas propias de las notas nuevas: ninguna muestra photo fallback, no fue necesaria reparacion.",
     "link": "https://github.com/carlospt-74/good-news/actions/runs/50345800887"
+  },
+  {
+    "timestamp_utc": "2026-12-25T12:27:19Z",
+    "trigger": "fase_a",
+    "status": "ok",
+    "summary": "Borrador semanal generado: 24 notas aprobadas (Deportes 4, Ciencia y Salud 2, Tecnologia 2, Medio Ambiente 6, Sociedad 6, Economia 1, Cultura 3), 3 de tema catolico/Vaticano, de 14+ paises distintos. Correo de revision enviado a carlos.perezt@gmail.com.",
+    "link": "https://github.com/carlospt-74/good-news/commit/e0bfbbab5ef9d7b318a9292d8b7ab3da2db1b7ef"
   }
 ]
