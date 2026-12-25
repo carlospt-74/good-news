@@ -1,1 +1,474 @@
-FILE:/tmp/claude-0/s/667681852016/scratchpad/good-news/estado/index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Estado del pipeline -- Buenas Noticias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #faf8f4; --bg-alt: #f2efe7; --ink: #201f1c; --ink-soft: #6b675e;
+    --line: #e5e0d5; --accent: #6b7a5e; --accent-deep: #3f4a37; --card-bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Inter', -apple-system, sans-serif; line-height: 1.6; font-size: 16px; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  header.site-header { background: var(--bg); border-bottom: 1px solid var(--line); }
+  .header-inner { max-width: 1000px; margin: 0 auto; padding: 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .logo { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 1.4rem; color: var(--ink); letter-spacing: -0.01em; }
+  .back-link { font-size: 0.82rem; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid transparent; }
+  .back-link:hover { color: var(--ink); border-color: var(--accent); }
+  main { max-width: 1000px; margin: 0 auto; padding: 40px 32px 80px; }
+  h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 2rem; margin: 0 0 10px; }
+  p.sub { color: var(--ink-soft); font-size: 0.95rem; margin: 0 0 40px; max-width: 640px; }
+  .run { display: grid; grid-template-columns: 190px 210px 90px 1fr; gap: 18px; align-items: start; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .run .ts { color: var(--ink-soft); font-size: 0.85rem; white-space: nowrap; }
+  .run .trig { font-weight: 600; font-size: 0.92rem; }
+  .run .status-pill { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 4px 11px; border-radius: 999px; width: fit-content; }
+  .run .summary { font-size: 0.92rem; color: var(--ink); }
+  .run .summary a { text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+  .empty { color: var(--ink-soft); padding: 40px 0; }
+  footer { border-top: 1px solid var(--line); padding: 40px 32px; text-align: center; color: var(--ink-soft); font-size: 0.8rem; }
+  @media (max-width: 720px) {
+    .run { grid-template-columns: 1fr; gap: 6px; padding: 20px 0; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <span class="logo">Estado del pipeline</span>
+    <a href="../" class="back-link">&larr; Volver al inicio</a>
+  </div>
+</header>
+<main>
+  <h1>Buenas Noticias -- estado del pipeline</h1>
+  <p class="sub">Historial de las corridas de Fase A, Fase B y sus dos vigías. Página de uso interno (no aparece en el menú del sitio ni se indexa en buscadores). Todas las horas se muestran en hora de Monterrey, México (UTC-6). Generada automáticamente en cada corrida -- última actualización: 25-dic-26 - 6:48:40 a.m.</p>
+  
+  <div class="run">
+    <div class="ts">25-dic-26 - 6:48:40 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Fase A genero borrador (pendiente_2026-12-25.json) y correo de revision sin problema; no fue necesario intervenir.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">25-dic-26 - 6:27:19 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 24 notas aprobadas (Deportes 4, Ciencia y Salud 2, Tecnologia 2, Medio Ambiente 6, Sociedad 6, Economia 1, Cultura 3), 3 de tema catolico/Vaticano, de 14+ paises distintos. Correo de revision enviado a carlos.perezt@gmail.com. <a href="https://github.com/carlospt-74/good-news/commit/e0bfbbab5ef9d7b318a9292d8b7ab3da2db1b7ef" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">18-dic-26 - 12:15:34 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Confirme la publicacion semanal (23 notas nuevas, commit 6eed78c8, 310 notas vigentes en 11 categorias) verificando de forma independiente build-site.yml (run 50345800887, success) y attach-photos.yml (run 50345851132, success). Revise home + 9 categorias + las 23 paginas propias de las notas nuevas: ninguna muestra photo fallback, no fue necesaria reparacion. <a href="https://github.com/carlospt-74/good-news/actions/runs/50345800887" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">18-dic-26 - 11:08:01 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 23 notas nuevas agregadas. Total vigente: 310 notas en 11 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">18-dic-26 - 6:47:24 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Fase A genero borrador y correo sin problema (pendiente_2026-12-18.json presente en el repo); no fue necesario intervenir.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">18-dic-26 - 6:32:29 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 23 notas, 9 categorias, paises de todo el continente (3 catolicas/Vaticano: Vatican News, Univision, Caritas Colombia). Correo de revision enviado. <a href="https://github.com/carlospt-74/good-news/commit/1bfb6af6e7bc4b05f187b8f72fdb96423e05fd8f" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">11-dic-26 - 12:15:22 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Confirme la publicacion semanal (24 notas nuevas, commit 0b559864, 320 notas vigentes en 10 categorias) verificando de forma independiente build-site.yml (run 48832776204, success) y attach-photos.yml (run 48832813227, success). Revise home + 8 categorias + las 24 paginas propias de las notas nuevas: ninguna muestra photo fallback, no fue necesaria reparacion. <a href="https://github.com/carlospt-74/good-news/actions/runs/48832776204" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">11-dic-26 - 11:08:02 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 24 notas nuevas agregadas. Total vigente: 320 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">11-dic-26 - 6:46:04 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Fase A generó borrador (pendiente_2026-12-11.json, 33066 bytes en data/pending) y correo &quot;Buenas Noticias — borrador semanal del 2026-12-11, listo para tu revision&quot; sin problema; no fue necesario intervenir.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">11-dic-26 - 6:24:09 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 24 notas, 8 categorias, 10 paises/territorios distintos mas Vatican News, 3 catolicas/Vaticano. Correo de revision enviado a carlos.perezt@gmail.com. <a href="https://github.com/carlospt-74/good-news/commit/4f2e6eebf443cff33019b99314f63fab837f2dbe" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">07-dic-26 - 3:18:29 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 309 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">07-dic-26 - 3:11:11 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 309 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">04-dic-26 - 12:25:00 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Confirme la publicacion semanal (26 notas nuevas, commit b0b487bb, 312 notas vigentes) verificando de forma independiente build-site.yml (run 47383712483, success) y attach-photos.yml (run 47383751306, success). Revise home + 8 categorias + las 26 paginas propias de las notas nuevas: ninguna muestra photo fallback, no fue necesaria reparacion.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">04-dic-26 - 11:08:31 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 26 notas nuevas agregadas. Total vigente: 312 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">04-dic-26 - 6:47:00 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Fase A generó borrador y correo sin problema (archivo pendiente_2026-12-04.json de 33128 bytes en el repo y correo &#x27;Buenas Noticias — borrador semanal del 2026-12-04, listo para tu revisión&#x27; enviado); no fue necesario intervenir.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">04-dic-26 - 6:28:00 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 26 notas, 8 categorias (Deportes, Economia, Ciencia y Salud, Medio Ambiente, Sociedad, Tecnologia, Cultura, IA), 14 paises/territorios (Costa Rica, Puerto Rico, Jamaica, EE.UU., Colombia, Peru, Chile, Argentina, Brasil, Bolivia, Canada, Montserrat, Mexico, Panama), 4 catolicas/Vaticano. Busqueda ampliada a todo el continente americano con busqueda dedicada catolica/Vaticano. Correo de revision enviado a Charly. <a href="https://github.com/carlospt-74/good-news/commit/fa36a4d792180b7d6cf1c1013dcb9c6e4a9ced13" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">27-nov-26 - 12:17:00 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Confirme la publicacion semanal (18 notas nuevas, commit 085e2a41, 289 notas vigentes) verificando de forma independiente build-site.yml (run 46039453552, success) y attach-photos.yml (run 46039476424, success); revise home, las 8 categorias y el permalink propio de cada una de las 18 notas nuevas (confirmando la lista real via diff de arboles git, no solo el conteo del correo) -- ninguna muestra &#x27;photo fallback&#x27;, todas con foto real de Pexels. No fue necesario reparar nada. <a href="https://github.com/carlospt-74/good-news/actions/runs/46039453552" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">27-nov-26 - 11:08:48 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 18 notas nuevas agregadas. Total vigente: 289 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">27-nov-26 - 6:46:02 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Fase A generó borrador y correo sin problema (archivo pendiente_2026-11-27.json en el repo y correo &#x27;Buenas Noticias — borrador semanal del 2026-11-27&#x27; enviado); no fue necesario intervenir.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">27-nov-26 - 6:09:09 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 19 notas, 8 categorias, 12 paises, 3 catolicas. Correo enviado. <a href="https://github.com/carlospt-74/good-news/commit/74e9209fdb0d5f70bf3c9b9a7f37b9e876f98917" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">20-nov-26 - 12:16:19 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Confirme la publicacion semanal (20 notas nuevas, commit 558a7539, 274 notas vigentes) verificando de forma independiente build-site.yml (run 44780628340, success) y attach-photos.yml (run 44780658431, success); revise home, las 8 categorias y el permalink propio de cada una de las 20 notas nuevas -- ninguna muestra &#x27;photo fallback&#x27;, todas con foto real de Pexels. No fue necesario reparar nada. <a href="https://github.com/carlospt-74/good-news/actions/runs/44780628340" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">20-nov-26 - 11:10:10 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 20 notas nuevas agregadas. Total vigente: 274 notas en 10 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">20-nov-26 - 6:47:00 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Fase A generó el borrador pendiente de hoy (pendiente_2026-11-20.json, 22.6 KB) en el repo sin problema; no fue necesario intervenir.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">20-nov-26 - 6:30:00 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 20 notas, 8 categorias, 10 paises/regiones, 3 catolicas/Vaticano. Correo de revision enviado a Charly. <a href="https://github.com/carlospt-74/good-news/commit/6878f447c7317798557e33b307f6257695aba501" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">06-nov-26 - 6:34:26 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 18 notas, 8 categorias, al menos 7 paises/regiones, 3 catolicas/Vaticano. Correo de revision enviado a Charly. <a href="https://github.com/carlospt-74/good-news/commit/c797529a58c3cea31c7afc5a669da36bce9ef225" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">30-oct-26 - 12:21:42 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Correo de confirmacion del 2026-10-30 encontrado y verificado de forma independiente: build-site.yml (run 41096648903) y attach-photos.yml (run 41096674170) terminaron en success. Las 44 notas nuevas tienen image_url real de Pexels y ninguna muestra photo fallback, ni en home/categoria ni en su pagina propia (verificado via diff de ambos commits). Sin hallazgos, sin reparacion necesaria.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">30-oct-26 - 11:11:41 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 44 notas nuevas agregadas. Total vigente: 204 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">30-oct-26 - 7:30:00 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">45 notas verificadas y reescritas (8 categorias, 6 catolicas/Vaticano) subidas a data/pending/pendiente_2026-10-30.json; correo de revision enviado a Charly. <a href="https://github.com/carlospt-74/good-news/commit/299e3b93de28e6b4a22645fb3c15dfda0ac58186" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">30-oct-26 - 6:49:00 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#8a6d1d; background:#faf1d9">Aviso</span></div>
+    <div class="summary">Fase A aun en curso (menos de 45 min desde el disparo de las 12:34 UTC), se espero sin reintentar; correo informativo enviado a Charly.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">23-oct-26 - 12:24:56 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 160 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">23-oct-26 - 12:20:50 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Correo de confirmacion del 2026-10-23 encontrado y verificado de forma independiente: build-site.yml (run 39991894436) y attach-photos.yml (run 39991919888) terminaron en success; home, las 7 categorias y el permalink propio de cada una de las 25 notas nuevas se revisaron y ninguno muestra photo fallback. Nota aparte, sin relacion con Fase B: a las 18:08 UTC hubo una segunda corrida independiente de build-site.yml (run 40000851023, success, 0 notas nuevas) y de attach-photos.yml (run 40000818026, success), por un fix de codigo (choose_featured, bug de la nota sin fecha fija en &#x27;Lo mejor de hoy&#x27;) que Charly subio directo a main mas una reconstruccion de mantenimiento; no afecto las fotos de las 25 notas de esta semana. Sin pendientes. <a href="https://github.com/carlospt-74/good-news/actions/runs/39991894436" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">23-oct-26 - 12:08:34 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 160 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">23-oct-26 - 11:03:26 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 25 notas nuevas agregadas. Total vigente: 160 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">23-oct-26 - 7:00:00 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 25 notas (7 categorias, 2 catolicas/Vaticano), subido a data/pending/pendiente_2026-10-23.json y correo de revision enviado a Charly. <a href="https://github.com/carlospt-74/good-news/commit/c3df02e3b75760d5f96206dc871af00e77745b7d" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">23-oct-26 - 6:54:27 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#8a6d1d; background:#faf1d9">Aviso</span></div>
+    <div class="summary">Fase A (trig_01M5rAiFf2bLou3P5PRTCiLv) se disparo hoy a las 12:25:20 UTC; a las 12:47 UTC su estado aun no era definitivo y no habia ni archivo pendiente ni correo del borrador (menos de 45 min desde el disparo). Se espero sin reintentar (para no duplicar la corrida) y se envio correo informativo a Charly; si no llega nada, la Fase B de las 17:00 UTC avisara.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">16-oct-26 - 1:20:27 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 3 notas nuevas agregadas. Total vigente: 135 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">16-oct-26 - 12:22:06 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Correo de confirmacion del 2026-10-16 encontrado y verificado de forma independiente: build-site.yml (run 38936858275) y attach-photos.yml (run 38936879571) terminaron en success; home, las 8 categorias y el permalink de cada una de las 9 notas nuevas se revisaron y ninguno muestra photo fallback. Sin pendientes. <a href="https://github.com/carlospt-74/good-news/actions/runs/38936858275" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">16-oct-26 - 11:04:32 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 9 notas nuevas agregadas. Total vigente: 132 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">16-oct-26 - 6:38:59 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 10 notas, 8 categorias (Deportes x2, Economia, Ciencia y Salud, Medio Ambiente x2, Sociedad, Tecnologia, Cultura, IA), 10 paises/territorios (Puerto Rico, EE.UU., El Salvador, Chile, Brasil, Argentina, Venezuela, Peru, Mexico, Canada). Correo de revision enviado a Charly. <a href="https://github.com/carlospt-74/good-news/commit/00b875c4689a50d357fca8dfbf1b4fbf7d56dc95" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">09-oct-26 - 12:26:51 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Charly respondio con instruccion explicita (&quot;Publicar la lista que esta actualmente en el repo&quot;) al correo de diagnostico de la inconsistencia de Fase A; dispare build-site.yml (run 37972234957, success, 10 notas nuevas, 123 notas vigentes) y confirme de forma independiente el workflow de fotos (attach-photos.yml, run 37972252335, success): las 10 notas nuevas muestran foto real de Pexels en home, en su categoria y en su pagina propia (permalink), sin &#x27;photo fallback&#x27; en ningun lado. No fue necesario reparar nada. <a href="https://github.com/carlospt-74/good-news/actions/runs/37972234957" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">09-oct-26 - 12:17:31 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 10 notas nuevas agregadas. Total vigente: 123 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">09-oct-26 - 11:11:00 a.m.</div>
+    <div class="trig">Fase B — aprobación + publicación</div>
+    <div><span class="status-pill" style="color:#8a6d1d; background:#faf1d9">Aviso</span></div>
+    <div class="summary">Dos corridas de Fase A de hoy (la original demorada y el reintento del vigia) escribieron contenido distinto en pendiente_2026-10-09.json casi al mismo tiempo (commits 66cc2e7 13:01 UTC vs 54c6264 13:05 UTC) y mandaron 2 correos con listas de notas diferentes bajo el mismo asunto; el commit 54c6264 sobrescribio al primero. No se publico nada: se pidio a Charly por correo que confirme explicitamente cual lista usar (o ninguna) antes de disparar el Action. <a href="https://github.com/carlospt-74/good-news/commits/main" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">09-oct-26 - 7:15:19 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado en reintento del vigia (la corrida de las 12:00 UTC no produjo archivo ni correo): 10 notas verificadas (Deportes x2, Ciencia y Salud, Medio Ambiente x2, Sociedad, Tecnologia, IA, Economia, Cultura) de 9 paises (Uruguay, Panama, Brasil x2, Costa Rica, EE. UU., Colombia, Argentina, Peru, Chile). Busqueda ampliada a todo el continente americano. Subido a data/pending/pendiente_2026-10-09.json y enviado correo de revision a Charly. <a href="https://github.com/carlospt-74/good-news/commit/54c6264d4e51525588517421d483bd0d02dd5b7c" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">04-oct-26 - 5:41:11 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 113 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">02-oct-26 - 12:21:30 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Confirme la publicacion semanal (10 notas nuevas, commit b9076f4a, 113 notas vigentes) verificando de forma independiente build-site.yml (run 37038058946, success) y attach-photos.yml (run 37038089644, success); revise home, las 8 categorias y el permalink propio de las 10 notas nuevas -- ninguna muestra &#x27;photo fallback&#x27;, todas con foto real de Pexels. Nota aparte: el correo de confirmacion de Fase B cito por error el run de attach-photos.yml como si fuera el de build-site.yml; no afecta el resultado porque ambos terminaron en success. <a href="https://github.com/carlospt-74/good-news/actions/runs/37038058946" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">02-oct-26 - 11:03:06 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 10 notas nuevas agregadas. Total vigente: 113 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">02-oct-26 - 6:51:12 a.m.</div>
+    <div class="trig">Vigía Fase A</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Confirme que Fase A si genero el borrador (pendiente_2026-10-02.json en el repo) y el correo de hoy (asunto &quot;Buenas Noticias — borrador semanal del 2026-10-02, listo para tu revision&quot;); no fue necesario reintentar. <a href="https://github.com/carlospt-74/good-news/blob/main/data/pending/pendiente_2026-10-02.json" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">02-oct-26 - 6:32:44 a.m.</div>
+    <div class="trig">Fase A — búsqueda + borrador</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Borrador semanal generado: 10 notas verificadas (Deportes x2, Economia, Ciencia y Salud, Medio Ambiente x2, Sociedad, Tecnologia, IA, Cultura) de 8 paises (Mexico, Chile, Canada, Bolivia, Brasil x2, Jamaica, EE. UU. x2, Panama). Subido a data/pending/pendiente_2026-10-02.json y enviado correo de revision a Charly. <a href="https://github.com/carlospt-74/good-news/commit/09ca08ec550c828886e822311383c807223504d3" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
+  <div class="run">
+    <div class="ts">28-sep-26 - 11:51:28 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 9:47:43 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 9:38:48 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 9:26:01 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 6:01:11 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 4:29:32 p.m.</div>
+    <div class="trig">migracion-partials</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Migracion de header/footer (backfill Fase 2): 103 notas migradas, 0 ya estaban al dia, 0 archivo(s) no encontrado(s), 0 con forma inesperada (sin tocar). Registro mecanico de una migracion puntual.</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 2:16:28 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 12:21:48 p.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 11:27:45 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Eliminadas: 1 notas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 11:18:57 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 1 notas nuevas agregadas. Total vigente: 104 notas en 9 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 11:04:19 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Eliminadas: 1 notas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+
+  <div class="run">
+    <div class="ts">26-sep-26 - 11:00:55 a.m.</div>
+    <div class="trig">build-site-action</div>
+    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
+    <div class="summary">Reconstruccion automatica via GitHub Action: 1 notas nuevas agregadas. Total vigente: 104 notas en 9 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
+  </div>
+</main>
+<footer>Buenas Noticias -- panel interno de monitoreo del pipeline editorial.</footer>
+</body>
+</html>
