@@ -4496,7 +4496,11 @@
     "category": "Deportes",
     "image_query": "teenage boy heptathlon athletics",
     "date_added": "2026-12-25",
-    "slug": "un-adolescente-hondureno-de-14-anos-rompe-un-record-centroamericano-de"
+    "slug": "un-adolescente-hondureno-de-14-anos-rompe-un-record-centroamericano-de",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/13980451/pexels-photo-13980451.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Hawk i i",
+    "image_source_url": "https://www.pexels.com/photo/an-athlete-on-a-running-track-13980451/"
   },
   {
     "title": "Dos atletas dominicanos rompen récords históricos en la Maratón de Santiago, ahora Patrimonio Inmaterial de la ciudad",
@@ -4507,7 +4511,11 @@
     "category": "Deportes",
     "image_query": "marathon runners crossing finish line",
     "date_added": "2026-12-25",
-    "slug": "dos-atletas-dominicanos-rompen-records-historicos-en-la-maraton-de-san"
+    "slug": "dos-atletas-dominicanos-rompen-records-historicos-en-la-maraton-de-san",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/14585153/pexels-photo-14585153.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "RUN 4 FFWPU",
+    "image_source_url": "https://www.pexels.com/photo/photo-of-men-at-the-finish-line-14585153/"
   },
   {
     "title": "La selección femenina U15 de baloncesto de Costa Rica gana su primer título centroamericano",
@@ -4518,7 +4526,11 @@
     "category": "Deportes",
     "image_query": "girls youth basketball team celebration",
     "date_added": "2026-12-25",
-    "slug": "la-seleccion-femenina-u15-de-baloncesto-de-costa-rica-gana-su-primer-t"
+    "slug": "la-seleccion-femenina-u15-de-baloncesto-de-costa-rica-gana-su-primer-t",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/159812/team-girls-basketball-team-girls-basketball-159812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Pixabay",
+    "image_source_url": "https://www.pexels.com/photo/ladies-forming-a-circle-159812/"
   },
   {
     "title": "Un ensayo de siete años en Brasil muestra que mosquitos modificados redujeron el dengue en más de 60%",
@@ -4529,7 +4541,11 @@
     "category": "Ciencia y Salud",
     "image_query": "mosquito research lab tubes",
     "date_added": "2026-12-25",
-    "slug": "un-ensayo-de-siete-anos-en-brasil-muestra-que-mosquitos-modificados-re"
+    "slug": "un-ensayo-de-siete-anos-en-brasil-muestra-que-mosquitos-modificados-re",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/9259931/pexels-photo-9259931.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Jess Loiterton",
+    "image_source_url": "https://www.pexels.com/photo/laboratory-vials-with-samples-9259931/"
   },
   {
     "title": "Brasil probará en enero la primera vacuna propia contra la malaria más común de América",
@@ -4540,7 +4556,11 @@
     "category": "Ciencia y Salud",
     "image_query": "vaccine vial laboratory research",
     "date_added": "2026-12-25",
-    "slug": "brasil-probara-en-enero-la-primera-vacuna-propia-contra-la-malaria-mas"
+    "slug": "brasil-probara-en-enero-la-primera-vacuna-propia-contra-la-malaria-mas",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/5922051/pexels-photo-5922051.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Thirdman",
+    "image_source_url": "https://www.pexels.com/photo/five-clear-glass-bottles-on-table-5922051/"
   },
   {
     "title": "Veteranos ciegos de El Paso reciben gafas con inteligencia artificial que les devuelven independencia",
@@ -4551,7 +4571,11 @@
     "category": "Tecnología",
     "image_query": "blind man wearing smart glasses",
     "date_added": "2026-12-25",
-    "slug": "veteranos-ciegos-de-el-paso-reciben-gafas-con-inteligencia-artificial"
+    "slug": "veteranos-ciegos-de-el-paso-reciben-gafas-con-inteligencia-artificial",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/7188709/pexels-photo-7188709.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Eren Li",
+    "image_source_url": "https://www.pexels.com/photo/photo-of-man-sitting-on-a-couch-7188709/"
   },
   {
     "title": "Un estudiante con discapacidad en las manos impulsó una app que abre la robótica educativa a más niños",
@@ -4562,7 +4586,11 @@
     "category": "Tecnología",
     "image_query": "teenage boy robotics competition joystick",
     "date_added": "2026-12-25",
-    "slug": "un-estudiante-con-discapacidad-en-las-manos-impulso-una-app-que-abre-l"
+    "slug": "un-estudiante-con-discapacidad-en-las-manos-impulso-una-app-que-abre-l",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/7869244/pexels-photo-7869244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Vanessa Loring",
+    "image_source_url": "https://www.pexels.com/photo/ethnic-boy-testing-new-robot-7869244/"
   },
   {
     "title": "Un proyecto en las sierras de Córdoba recupera 76 hectáreas de bosque nativo y genera empleo local",
@@ -4573,7 +4601,11 @@
     "category": "Medio Ambiente",
     "image_query": "volunteers planting trees forest",
     "date_added": "2026-12-25",
-    "slug": "un-proyecto-en-las-sierras-de-cordoba-recupera-76-hectareas-de-bosque"
+    "slug": "un-proyecto-en-las-sierras-de-cordoba-recupera-76-hectareas-de-bosque",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/8543585/pexels-photo-8543585.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Mikhail Nilov",
+    "image_source_url": "https://www.pexels.com/photo/man-wearing-blue-volunteer-shirt-8543585/"
   },
   {
     "title": "El mono aullador que había desaparecido de un corredor biológico argentino vuelve a reproducirse en libertad",
@@ -4584,7 +4616,11 @@
     "category": "Medio Ambiente",
     "image_query": "howler monkey in tree",
     "date_added": "2026-12-25",
-    "slug": "el-mono-aullador-que-habia-desaparecido-de-un-corredor-biologico-argen"
+    "slug": "el-mono-aullador-que-habia-desaparecido-de-un-corredor-biologico-argen",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/7146780/pexels-photo-7146780.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Samuel Sweet",
+    "image_source_url": "https://www.pexels.com/photo/black-monkey-on-tree-branch-7146780/"
   },
   {
     "title": "Colombia libera 19 cocodrilos adultos del Orinoco para intentar salvar a la especie de la extinción",
@@ -4595,7 +4631,11 @@
     "category": "Medio Ambiente",
     "image_query": "crocodile release river conservation",
     "date_added": "2026-12-25",
-    "slug": "colombia-libera-19-cocodrilos-adultos-del-orinoco-para-intentar-salvar"
+    "slug": "colombia-libera-19-cocodrilos-adultos-del-orinoco-para-intentar-salvar",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/33712600/pexels-photo-33712600.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Regan Dsouza",
+    "image_source_url": "https://www.pexels.com/photo/crocodile-resting-by-pond-in-natural-habitat-33712600/"
   },
   {
     "title": "Más de 500 tortugas gigantes regresan a su hábitat natural en las Galápagos tras años de crianza",
@@ -4606,7 +4646,11 @@
     "category": "Medio Ambiente",
     "image_query": "giant tortoise Galapagos islands",
     "date_added": "2026-12-25",
-    "slug": "mas-de-500-tortugas-gigantes-regresan-a-su-habitat-natural-en-las-gala"
+    "slug": "mas-de-500-tortugas-gigantes-regresan-a-su-habitat-natural-en-las-gala",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/32544310/pexels-photo-32544310.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Vika Glitter",
+    "image_source_url": "https://www.pexels.com/photo/close-up-of-giant-tortoise-in-natural-habitat-32544310/"
   },
   {
     "title": "Investigadores descubren por sorpresa una colonia de marmotas en una zona que creían deshabitada",
@@ -4617,7 +4661,11 @@
     "category": "Medio Ambiente",
     "image_query": "marmot wildlife mountain burrow",
     "date_added": "2026-12-25",
-    "slug": "investigadores-descubren-por-sorpresa-una-colonia-de-marmotas-en-una-z"
+    "slug": "investigadores-descubren-por-sorpresa-una-colonia-de-marmotas-en-una-z",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/33906741/pexels-photo-33906741.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Bruno Kraler",
+    "image_source_url": "https://www.pexels.com/photo/two-marmots-in-a-lush-meadow-setting-33906741/"
   },
   {
     "title": "Un pueblo canadiense de 650 habitantes ofrece cena de Navidad gratis a domicilio desde hace años",
@@ -4628,7 +4676,11 @@
     "category": "Sociedad",
     "image_query": "volunteers delivering christmas meal",
     "date_added": "2026-12-25",
-    "slug": "un-pueblo-canadiense-de-650-habitantes-ofrece-cena-de-navidad-gratis-a"
+    "slug": "un-pueblo-canadiense-de-650-habitantes-ofrece-cena-de-navidad-gratis-a",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/14831801/pexels-photo-14831801.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Samuel Peter",
+    "image_source_url": "https://www.pexels.com/photo/people-in-christmas-costumes-giving-away-presents-on-a-christmas-event-in-city-14831801/"
   },
   {
     "title": "Una maestra organizó una colecta que, un año después, le dio una casa nueva a una familia desplazada por el huracán",
@@ -4639,7 +4691,11 @@
     "category": "Sociedad",
     "image_query": "family receiving new house keys",
     "date_added": "2026-12-25",
-    "slug": "una-maestra-organizo-una-colecta-que-un-ano-despues-le-dio-una-casa-nu"
+    "slug": "una-maestra-organizo-una-colecta-que-un-ano-despues-le-dio-una-casa-nu",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/8482871/pexels-photo-8482871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Thirdman",
+    "image_source_url": "https://www.pexels.com/photo/a-person-handing-out-the-keys-8482871/"
   },
   {
     "title": "La tradición de la olla roja navideña sigue sosteniendo la ayuda alimentaria del Ejército de Salvación en Trinidad y Tobago",
@@ -4650,7 +4706,11 @@
     "category": "Sociedad",
     "image_query": "red kettle christmas donation",
     "date_added": "2026-12-25",
-    "slug": "la-tradicion-de-la-olla-roja-navidena-sigue-sosteniendo-la-ayuda-alime"
+    "slug": "la-tradicion-de-la-olla-roja-navidena-sigue-sosteniendo-la-ayuda-alime",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/30431743/pexels-photo-30431743.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Jenna Hamra",
+    "image_source_url": "https://www.pexels.com/photo/festive-kitchen-table-with-colorful-kettles-30431743/"
   },
   {
     "title": "La UNESCO reconoce el programa que salvó una tradición artística haitiana de los ataques de pandillas",
@@ -4661,7 +4721,11 @@
     "category": "Cultura",
     "image_query": "metal sculpture art workshop",
     "date_added": "2026-12-25",
-    "slug": "la-unesco-reconoce-el-programa-que-salvo-una-tradicion-artistica-haiti"
+    "slug": "la-unesco-reconoce-el-programa-que-salvo-una-tradicion-artistica-haiti",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/10096872/pexels-photo-10096872.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Mathias Reding",
+    "image_source_url": "https://www.pexels.com/photo/an-atelier-signage-posted-on-white-gate-10096872/"
   },
   {
     "title": "El Maracatu Nação de Pernambuco, con 226 años de historia, es declarado Patrimonio de la Humanidad",
@@ -4672,7 +4736,11 @@
     "category": "Cultura",
     "image_query": "brazilian drummers parade costume",
     "date_added": "2026-12-25",
-    "slug": "el-maracatu-nacao-de-pernambuco-con-226-anos-de-historia-es-declarado"
+    "slug": "el-maracatu-nacao-de-pernambuco-con-226-anos-de-historia-es-declarado",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/28538697/pexels-photo-28538697.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Davi Nicoletto",
+    "image_source_url": "https://www.pexels.com/photo/energetic-carnival-street-drumming-performance-28538697/"
   },
   {
     "title": "El Papa León XIV celebra con música y cena a personas vulnerables de Roma en un concierto de caridad navideño",
@@ -4683,7 +4751,11 @@
     "category": "Sociedad",
     "image_query": "christmas concert choir audience",
     "date_added": "2026-12-25",
-    "slug": "el-papa-leon-xiv-celebra-con-musica-y-cena-a-personas-vulnerables-de-r"
+    "slug": "el-papa-leon-xiv-celebra-con-musica-y-cena-a-personas-vulnerables-de-r",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/35092671/pexels-photo-35092671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Quang Vuong",
+    "image_source_url": "https://www.pexels.com/photo/christmas-concert-in-a-beautiful-church-interior-35092671/"
   },
   {
     "title": "Un apostolado católico de Denver que acompaña a personas sin hogar se reúne con el Papa León XIV en el Vaticano",
@@ -4694,7 +4766,11 @@
     "category": "Sociedad",
     "image_query": "volunteers helping homeless man",
     "date_added": "2026-12-25",
-    "slug": "un-apostolado-catolico-de-denver-que-acompana-a-personas-sin-hogar-se"
+    "slug": "un-apostolado-catolico-de-denver-que-acompana-a-personas-sin-hogar-se",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/9532269/pexels-photo-9532269.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Timur Weber",
+    "image_source_url": "https://www.pexels.com/photo/woman-giving-food-to-the-man-on-the-street-9532269/"
   },
   {
     "title": "Jennifer Hudson canta a Aretha Franklin para el Papa León XIV, también de Chicago, en concierto navideño del Vaticano",
@@ -4705,7 +4781,11 @@
     "category": "Cultura",
     "image_query": "woman singer concert stage",
     "date_added": "2026-12-25",
-    "slug": "jennifer-hudson-canta-a-aretha-franklin-para-el-papa-leon-xiv-tambien"
+    "slug": "jennifer-hudson-canta-a-aretha-franklin-para-el-papa-leon-xiv-tambien",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/8198205/pexels-photo-8198205.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "RDNE Stock project",
+    "image_source_url": "https://www.pexels.com/photo/a-woman-smiling-while-holding-a-microphone-8198205/"
   },
   {
     "title": "Naciones indígenas de Alberta recuperan manadas de bisontes mediante un tratado transfronterizo con Estados Unidos",
@@ -4716,7 +4796,11 @@
     "category": "Medio Ambiente",
     "image_query": "bison herd grassland",
     "date_added": "2026-12-25",
-    "slug": "naciones-indigenas-de-alberta-recuperan-manadas-de-bisontes-mediante-u"
+    "slug": "naciones-indigenas-de-alberta-recuperan-manadas-de-bisontes-mediante-u",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/34761080/pexels-photo-34761080.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "David Solce",
+    "image_source_url": "https://www.pexels.com/photo/herd-of-bison-grazing-in-utah-landscape-34761080/"
   },
   {
     "title": "La Fundación Scotiabank Jamaica dona 3 millones de dólares para apoyar la labor navideña del Ejército de Salvación",
@@ -4727,6 +4811,10 @@
     "category": "Sociedad",
     "image_query": "christmas gift hampers volunteers",
     "date_added": "2026-12-25",
-    "slug": "la-fundacion-scotiabank-jamaica-dona-3-millones-de-dolares-para-apoyar"
+    "slug": "la-fundacion-scotiabank-jamaica-dona-3-millones-de-dolares-para-apoyar",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/14831647/pexels-photo-14831647.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Samuel Peter",
+    "image_source_url": "https://www.pexels.com/photo/charity-in-christmas-time-14831647/"
   }
 ]
