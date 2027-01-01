@@ -500,5 +500,12 @@
     "status": "ok",
     "summary": "Confirme la publicacion semanal (22 notas nuevas, commit 92bf9b02, 321 notas vigentes en 11 categorias; 2 notas del lote original se omitieron por duplicado de URL, sin intervencion necesaria) verificando de forma independiente build-site.yml (run 51819613413, success) y attach-photos.yml (run 51819643366, success). Revise home + 6 categorias afectadas + las 22 paginas propias de las notas nuevas: ninguna muestra el marcador photo fallback, no fue necesaria reparacion.",
     "link": "https://github.com/carlospt-74/good-news/actions/runs/51819613413"
+  },
+  {
+    "timestamp_utc": "2027-01-01T12:08:00Z",
+    "trigger": "fase_a",
+    "status": "ok",
+    "summary": "Borrador semanal generado: 18 notas, 8 categorias, 11 paises/territorios distintos (incluye Vaticano), 3 catolicas/Vaticano. Busqueda ampliada a todo el continente americano con busqueda dedicada catolica/Vaticano. Correo de revision enviado a carlos.perezt@gmail.com.",
+    "link": "https://github.com/carlospt-74/good-news/commit/51e987e1d719df09bca8cda15d5a2f9dc5ed5d8c"
   }
 ]
