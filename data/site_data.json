@@ -4721,7 +4721,11 @@
     "category": "Deportes",
     "image_query": "women's soccer stadium crowd celebration",
     "date_added": "2027-01-01",
-    "slug": "la-final-femenil-mas-vista-en-la-historia-del-futbol-mexicano"
+    "slug": "la-final-femenil-mas-vista-en-la-historia-del-futbol-mexicano",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/32346959/pexels-photo-32346959.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Luis Andrés Villalón Vega",
+    "image_source_url": "https://www.pexels.com/photo/vibrant-football-fans-celebrating-in-chile-32346959/"
   },
   {
     "title": "Un equipo universitario de Estados Unidos conquista la histórica Copa Spengler",
@@ -4732,7 +4736,11 @@
     "category": "Deportes",
     "image_query": "ice hockey team celebrating trophy",
     "date_added": "2027-01-01",
-    "slug": "un-equipo-universitario-de-estados-unidos-conquista-la-historica-copa"
+    "slug": "un-equipo-universitario-de-estados-unidos-conquista-la-historica-copa",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/6468944/pexels-photo-6468944.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Tony Schnagl",
+    "image_source_url": "https://www.pexels.com/photo/a-group-of-men-celebrating-their-win-on-a-hockey-competition-6468944/"
   },
   {
     "title": "Marie-Philip Poulin es nombrada otra vez la mejor atleta femenina de Canadá",
@@ -4743,7 +4751,11 @@
     "category": "Deportes",
     "image_query": "female hockey player lifting trophy",
     "date_added": "2027-01-01",
-    "slug": "marie-philip-poulin-es-nombrada-otra-vez-la-mejor-atleta-femenina-de-c"
+    "slug": "marie-philip-poulin-es-nombrada-otra-vez-la-mejor-atleta-femenina-de-c",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/6468944/pexels-photo-6468944.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Tony Schnagl",
+    "image_source_url": "https://www.pexels.com/photo/a-group-of-men-celebrating-their-win-on-a-hockey-competition-6468944/"
   },
   {
     "title": "Una renta básica sin condiciones mejoró la vida de comunidades indígenas en la selva peruana",
@@ -4754,7 +4766,11 @@
     "category": "Economía",
     "image_query": "indigenous amazon community farming",
     "date_added": "2027-01-01",
-    "slug": "una-renta-basica-sin-condiciones-mejoro-la-vida-de-comunidades-indigen"
+    "slug": "una-renta-basica-sin-condiciones-mejoro-la-vida-de-comunidades-indigen",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/40653829/pexels-photo-40653829.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "DΛVΞ GΛRCIΛ",
+    "image_source_url": "https://www.pexels.com/photo/ecuadorian-woman-farming-in-lush-jungle-40653829/"
   },
   {
     "title": "Familias del PAN en Puerto Rico podrán sumar $30 para comprar frutas y vegetales frescos",
@@ -4765,7 +4781,11 @@
     "category": "Economía",
     "image_query": "fresh fruits vegetables grocery delivery",
     "date_added": "2027-01-01",
-    "slug": "familias-del-pan-en-puerto-rico-podran-sumar-30-para-comprar-frutas-y"
+    "slug": "familias-del-pan-en-puerto-rico-podran-sumar-30-para-comprar-frutas-y",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/6868789/pexels-photo-6868789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Kindel Media",
+    "image_source_url": "https://www.pexels.com/photo/a-man-holding-a-plastic-crate-full-of-vegetables-and-fruits-6868789/"
   },
   {
     "title": "Una persona recibe la primera terapia génica experimental contra la diabetes tipo 1",
@@ -4776,7 +4796,11 @@
     "category": "Ciencia y Salud",
     "image_query": "diabetes blood glucose monitor",
     "date_added": "2027-01-01",
-    "slug": "una-persona-recibe-la-primera-terapia-genica-experimental-contra-la-di"
+    "slug": "una-persona-recibe-la-primera-terapia-genica-experimental-contra-la-di",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/16984203/pexels-photo-16984203.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "i-SENS, USA",
+    "image_source_url": "https://www.pexels.com/photo/man-hands-holding-glucose-meter-16984203/"
   },
   {
     "title": "Un nuevo anticuerpo convierte los señuelos del cáncer en aliados del sistema inmunológico",
@@ -4787,7 +4811,11 @@
     "category": "Ciencia y Salud",
     "image_query": "scientist laboratory cancer research",
     "date_added": "2027-01-01",
-    "slug": "un-nuevo-anticuerpo-convierte-los-senuelos-del-cancer-en-aliados-del-s"
+    "slug": "un-nuevo-anticuerpo-convierte-los-senuelos-del-cancer-en-aliados-del-s",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/15831822/pexels-photo-15831822.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Jonathan Borba",
+    "image_source_url": "https://www.pexels.com/photo/laboratory-worker-doing-tests-15831822/"
   },
   {
     "title": "El bisonte americano sale de la lista de especies en peligro de extinción en México",
@@ -4798,7 +4826,11 @@
     "category": "Medio Ambiente",
     "image_query": "american bison herd grassland",
     "date_added": "2027-01-01",
-    "slug": "el-bisonte-americano-sale-de-la-lista-de-especies-en-peligro-de-extinc"
+    "slug": "el-bisonte-americano-sale-de-la-lista-de-especies-en-peligro-de-extinc",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/34761080/pexels-photo-34761080.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "David Solce",
+    "image_source_url": "https://www.pexels.com/photo/herd-of-bison-grazing-in-utah-landscape-34761080/"
   },
   {
     "title": "El jaguar vuelve a reproducirse en los Esteros del Iberá tras medio siglo de ausencia",
@@ -4809,7 +4841,11 @@
     "category": "Medio Ambiente",
     "image_query": "wild jaguar wetland South America",
     "date_added": "2027-01-01",
-    "slug": "el-jaguar-vuelve-a-reproducirse-en-los-esteros-del-ibera-tras-medio-si"
+    "slug": "el-jaguar-vuelve-a-reproducirse-en-los-esteros-del-ibera-tras-medio-si",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/41450787/pexels-photo-41450787.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Denitsa Kireva",
+    "image_source_url": "https://www.pexels.com/photo/jaguar-in-brazilian-wetland-habitat-41450787/"
   },
   {
     "title": "Una comunidad de Georgia decora sus casas con renos gigantes para alegrar a un niño con cáncer",
@@ -4820,7 +4856,11 @@
     "category": "Sociedad",
     "image_query": "inflatable reindeer christmas decoration neighborhood",
     "date_added": "2027-01-01",
-    "slug": "una-comunidad-de-georgia-decora-sus-casas-con-renos-gigantes-para-aleg"
+    "slug": "una-comunidad-de-georgia-decora-sus-casas-con-renos-gigantes-para-aleg",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/6126640/pexels-photo-6126640.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "ArtHouse Studio",
+    "image_source_url": "https://www.pexels.com/photo/black-coupe-parked-beside-brown-wooden-house-during-night-time-6126640/"
   },
   {
     "title": "El Papa pide que el bienestar se comparta con los más vulnerables y no sea un privilegio",
@@ -4831,7 +4871,11 @@
     "category": "Sociedad",
     "image_query": "church congregation mass community",
     "date_added": "2027-01-01",
-    "slug": "el-papa-pide-que-el-bienestar-se-comparta-con-los-mas-vulnerables-y-no"
+    "slug": "el-papa-pide-que-el-bienestar-se-comparta-con-los-mas-vulnerables-y-no",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/38274945/pexels-photo-38274945.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳",
+    "image_source_url": "https://www.pexels.com/photo/aerial-view-of-congregation-in-church-interior-38274945/"
   },
   {
     "title": "La Iglesia en Perú organiza una campaña solidaria para los afectados por El Niño",
@@ -4842,7 +4886,11 @@
     "category": "Sociedad",
     "image_query": "flood relief volunteers donation boxes",
     "date_added": "2027-01-01",
-    "slug": "la-iglesia-en-peru-organiza-una-campana-solidaria-para-los-afectados-p"
+    "slug": "la-iglesia-en-peru-organiza-una-campana-solidaria-para-los-afectados-p",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/6646952/pexels-photo-6646952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "RDNE Stock project",
+    "image_source_url": "https://www.pexels.com/photo/people-donating-goods-6646952/"
   },
   {
     "title": "El Arzobispado de Guadalajara repartirá cenas navideñas a más de 60 mil personas",
@@ -4853,7 +4901,11 @@
     "category": "Sociedad",
     "image_query": "volunteers serving christmas dinner charity",
     "date_added": "2027-01-01",
-    "slug": "el-arzobispado-de-guadalajara-repartira-cenas-navidenas-a-mas-de-60-mi"
+    "slug": "el-arzobispado-de-guadalajara-repartira-cenas-navidenas-a-mas-de-60-mi",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/6995298/pexels-photo-6995298.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Julia M Cameron",
+    "image_source_url": "https://www.pexels.com/photo/volunteers-giving-out-meals-wearing-face-masks-6995298/"
   },
   {
     "title": "Gafas con inteligencia artificial ayudan a personas con discapacidad visual a ganar independencia",
@@ -4864,7 +4916,11 @@
     "category": "Tecnología",
     "image_query": "blind man wearing smart glasses",
     "date_added": "2027-01-01",
-    "slug": "gafas-con-inteligencia-artificial-ayudan-a-personas-con-discapacidad-v"
+    "slug": "gafas-con-inteligencia-artificial-ayudan-a-personas-con-discapacidad-v",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/7188709/pexels-photo-7188709.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Eren Li",
+    "image_source_url": "https://www.pexels.com/photo/photo-of-man-sitting-on-a-couch-7188709/"
   },
   {
     "title": "Un hombre de Utah es el primero en usar a diario un brazo biónico conectado a sus nervios",
@@ -4875,7 +4931,11 @@
     "category": "Tecnología",
     "image_query": "man bionic prosthetic arm",
     "date_added": "2027-01-01",
-    "slug": "un-hombre-de-utah-es-el-primero-en-usar-a-diario-un-brazo-bionico-cone"
+    "slug": "un-hombre-de-utah-es-el-primero-en-usar-a-diario-un-brazo-bionico-cone",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/7688732/pexels-photo-7688732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Yaroslav Shuraev",
+    "image_source_url": "https://www.pexels.com/photo/a-close-up-shot-of-a-person-with-prosthetic-arms-7688732/"
   },
   {
     "title": "La Unesco declara Patrimonio de la Humanidad dos tradiciones guatemaltecas",
@@ -4886,7 +4946,11 @@
     "category": "Cultura",
     "image_query": "religious procession wooden crucifix Central America",
     "date_added": "2027-01-01",
-    "slug": "la-unesco-declara-patrimonio-de-la-humanidad-dos-tradiciones-guatemalt"
+    "slug": "la-unesco-declara-patrimonio-de-la-humanidad-dos-tradiciones-guatemalt",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/26570985/pexels-photo-26570985.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Maciej Cisowski",
+    "image_source_url": "https://www.pexels.com/photo/figure-of-jesus-christ-on-cross-26570985/"
   },
   {
     "title": "Cartagena se convierte en la primera ciudad colombiana con cuatro patrimonios culturales inmateriales",
@@ -4897,6 +4961,10 @@
     "category": "Cultura",
     "image_query": "street parade colorful costumes Caribbean",
     "date_added": "2027-01-01",
-    "slug": "cartagena-se-convierte-en-la-primera-ciudad-colombiana-con-cuatro-patr"
+    "slug": "cartagena-se-convierte-en-la-primera-ciudad-colombiana-con-cuatro-patr",
+    "image_attempted": true,
+    "image_url": "https://images.pexels.com/photos/35980201/pexels-photo-35980201.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "image_photographer": "Mario Spencer",
+    "image_source_url": "https://www.pexels.com/photo/colorful-parade-in-limon-costa-rica-35980201/"
   }
 ]
