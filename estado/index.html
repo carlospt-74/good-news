@@ -47,8 +47,15 @@
 </header>
 <main>
   <h1>Buenas Noticias -- estado del pipeline</h1>
-  <p class="sub">Historial de las corridas de Fase A, Fase B y sus dos vigías. Página de uso interno (no aparece en el menú del sitio ni se indexa en buscadores). Todas las horas se muestran en hora de Monterrey, México (UTC-6). Generada automáticamente en cada corrida -- última actualización: 01-ene-27 - 11:08:09 a.m.</p>
+  <p class="sub">Historial de las corridas de Fase A, Fase B y sus dos vigías. Página de uso interno (no aparece en el menú del sitio ni se indexa en buscadores). Todas las horas se muestran en hora de Monterrey, México (UTC-6). Generada automáticamente en cada corrida -- última actualización: 01-ene-27 - 12:21:20 p.m.</p>
   
+  <div class="run">
+    <div class="ts">01-ene-27 - 12:21:20 p.m.</div>
+    <div class="trig">Vigía Fase B</div>
+    <div><span class="status-pill" style="color:#8a6d1d; background:#faf1d9">Aviso</span></div>
+    <div class="summary">Confirme la publicacion semanal (commit 76fd48aa, build-site.yml run 53170799421 success, attach-photos.yml run 53170822319 success) verificando de forma independiente ambos Actions. Revise home + 8 categorias afectadas + las paginas propias de las 17 notas nuevas encontradas en site_data.json: ninguna muestra el marcador photo fallback, no fue necesaria reparacion de fotos. Sin embargo, el borrador aprobado por Charly traia 18 notas y solo 17 aparecen publicadas en site_data.json -- falta la nota de IA sobre deteccion de cancer de mama con IA en un hospital de Orange County, California (fuente ABC7 Los Angeles). No la encontre en el archivo previo tampoco (no es un caso de URL duplicada). Le envie correo aparte a Charly reportando la discrepancia; no intente corregirla yo mismo por no ser uno de los arreglos de bajo riesgo ya autorizados. <a href="https://github.com/carlospt-74/good-news/actions/runs/53170799421" target="_blank" rel="noopener">(ver detalle)</a></div>
+  </div>
+
   <div class="run">
     <div class="ts">01-ene-27 - 11:08:09 a.m.</div>
     <div class="trig">build-site-action</div>
@@ -460,13 +467,6 @@
     <div class="trig">migracion-partials</div>
     <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
     <div class="summary">Migracion de header/footer (backfill Fase 2): 103 notas migradas, 0 ya estaban al dia, 0 archivo(s) no encontrado(s), 0 con forma inesperada (sin tocar). Registro mecanico de una migracion puntual.</div>
-  </div>
-
-  <div class="run">
-    <div class="ts">26-sep-26 - 2:16:28 p.m.</div>
-    <div class="trig">build-site-action</div>
-    <div><span class="status-pill" style="color:#3f4a37; background:#eef1ea">OK</span></div>
-    <div class="summary">Reconstruccion automatica via GitHub Action: 0 notas nuevas agregadas. Total vigente: 103 notas en 8 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)</div>
   </div>
 </main>
 <footer>Buenas Noticias -- panel interno de monitoreo del pipeline editorial.</footer>

@@ -519,5 +519,12 @@
     "trigger": "build-site-action",
     "status": "ok",
     "summary": "Reconstruccion automatica via GitHub Action: 18 notas nuevas agregadas. Total vigente: 331 notas en 11 categorias. (Registro mecanico; el resumen cualitativo de aprobacion lo agrega Claude por separado si aplica.)"
+  },
+  {
+    "timestamp_utc": "2027-01-01T18:21:20Z",
+    "trigger": "vigia_fase_b",
+    "status": "warning",
+    "summary": "Confirme la publicacion semanal (commit 76fd48aa, build-site.yml run 53170799421 success, attach-photos.yml run 53170822319 success) verificando de forma independiente ambos Actions. Revise home + 8 categorias afectadas + las paginas propias de las 17 notas nuevas encontradas en site_data.json: ninguna muestra el marcador photo fallback, no fue necesaria reparacion de fotos. Sin embargo, el borrador aprobado por Charly traia 18 notas y solo 17 aparecen publicadas en site_data.json -- falta la nota de IA sobre deteccion de cancer de mama con IA en un hospital de Orange County, California (fuente ABC7 Los Angeles). No la encontre en el archivo previo tampoco (no es un caso de URL duplicada). Le envie correo aparte a Charly reportando la discrepancia; no intente corregirla yo mismo por no ser uno de los arreglos de bajo riesgo ya autorizados.",
+    "link": "https://github.com/carlospt-74/good-news/actions/runs/53170799421"
   }
 ]
